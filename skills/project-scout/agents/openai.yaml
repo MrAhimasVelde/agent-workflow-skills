@@ -1,0 +1,6 @@
+interface:
+  display_name: "Project Scout"
+  short_description: "Map relevant sources and project constraints"
+  default_prompt: "Use $project-scout to map the authoritative sources and relevant components for this task."
+policy:
+  allow_implicit_invocation: true
