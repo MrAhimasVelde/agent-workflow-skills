@@ -1,0 +1,6 @@
+interface:
+  display_name: "Task Orchestrator"
+  short_description: "Coordinate work and verify the combined result"
+  default_prompt: "Use $task-orchestrator to coordinate this task within its scope and validate the combined result."
+policy:
+  allow_implicit_invocation: true
